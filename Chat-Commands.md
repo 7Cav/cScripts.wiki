@@ -8,4 +8,4 @@
 
 ## See also
 - [[Features]]
-- [[Zen modules]]
+- [[Zeus Modules]]
