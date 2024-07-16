@@ -5,3 +5,7 @@
 | `#attendance`  | anyone  | Prints logged players that have connected to your RPT log. (A zeus zen module also exist) |
 | `#cscripts`    | anyone  | Prints the cScripts version number. |
 | `#loadout`     | anyone  | Prints your current Loadout and Loadout classname. |
+
+## See also
+- [[Features]]
+- [[Zen modules]]
