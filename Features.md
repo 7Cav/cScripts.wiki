@@ -14,6 +14,7 @@
   * [[HALO jump|Vehicle-Settings-and-Functions#HALO-jump]]
   * [[Vehicle Radio Preset|Radio#Vehicle-Radio]]
 * [[Simulated Population Centers]]
+* [[Chat Commands]]
 * [[Zeus Modules]]
 * [[CBA Mission Settings]]
 
