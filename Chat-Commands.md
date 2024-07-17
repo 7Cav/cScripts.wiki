@@ -2,7 +2,7 @@
 
 | Chat Command   | Scope   | Description |
 | -------------- | ------- | ----------- |
-| `#attendance`  | anyone  | Prints a copy paste friendly dialogue with all players that have attended the mission. It also prints RPT log. (A zeus zen module also exist doing the same) |
+| `#attendance`  | anyone  | Prints a copy paste friendly dialogue with all players that have attended the mission. It also prints to your RPT log. (A zeus zen module also exist doing the same) |
 | `#cscripts`    | anyone  | Prints the cScripts version number. |
 | `#loadout`     | anyone  | Prints your current Loadout and Loadout classname. |
 
