@@ -40,4 +40,3 @@ There are a alternative function called Base Crate this have exsactly the same f
 * [[Field Hospital]]
 * [[Logistical Crates]]
 * [[How to add a insignia]]
-* [[Regear Trooper Module]]
