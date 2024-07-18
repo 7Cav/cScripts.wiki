@@ -2,7 +2,7 @@
 
 The crate inventory, as well as loadout selections, is based around a given platoon and, as default, only members of the given platoon will be able to select loadouts from this crate. (A player spawned in as Charlie trooper will only be able to access a charlie crate loadouts. (This does not affect the crate inventory, jet.))
 
-The function is applied manually via Eden or can be spawned using a [[7Cav Moduel|7Cav-Modules]].
+The function is applied manually via Eden or can be spawned using a [[Zen Zeus Module|Zeus-Modules]].
 ```cpp
 /* Arguments:
  * 0: Object <OBJECT>
@@ -36,6 +36,7 @@ There are a alternative function called Base Crate this have exsactly the same f
 ```
 
 ## See also
+* [[Staging Zone|Staging]]
 * [[Field Hospital]]
 * [[Logistical Crates]]
 * [[How to add a insignia]]
